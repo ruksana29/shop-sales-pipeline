@@ -1,0 +1,5 @@
+order_id,customer,date,product,price,region
+1, john ,03/12/2026,Laptop,899,Edinburgh
+2,Sarah,2026-12-03,Mouse,,Glasgow
+2,Sarah,2026-12-03,Mouse,,Glasgow
+3,,12/03/2026,Keyboard,49,edinburgh
